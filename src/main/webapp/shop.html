@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Shopping Store</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #f3e8ff;
+            text-align: center;
+            padding: 40px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            width: 300px;
+            margin: auto;
+            border-radius: 20px;
+            box-shadow: 0 5px 15px #ccc;
+        }
+
+        h1 {
+            color: #762bd8;
+        }
+
+        button {
+            background: #762bd8;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 20px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #4c159b;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1> My Shopping Store</h1>
+
+    <div class="card">
+        <h2> Headphones</h2>
+        <h3>Price: 999/-</h3>
+
+        <form action="cart" method="post">
+            <button type="submit">Add to Cart </button>
+        </form>
+    </div>
+
+    <br>
+
+    <a href="cart">View Shopping Cart</a>
+
+</body>
+</html>
